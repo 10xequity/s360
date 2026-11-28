@@ -12,7 +12,7 @@ Static site — plain HTML/CSS/JS, no build step — on **GitHub Pages**. This r
 it replaces.
 
 Change history: `CHANGELOG.md`. How to edit safely: `EDITING_GUIDE.md`. What the owner still owes and
-how to go live: `HANDOFF.md`. Why it is built this way: `docs/`.
+how to go live, the changelog and the design research: private repo `10xequity/shoot360-hq`, folder `docs/s360-site/`.
 
 ---
 
