@@ -39,7 +39,7 @@ Every class, camp, league or drop-in mention must say registration is in the Sho
 
 **Fonts are self-hosted** in `assets/fonts/` and preloaded. No Google Fonts `<link>`.
 
-**`wix-archive/` is 237 MB of originals.** Disallowed in `robots.txt`, not linked. Do not delete it.
+**The old Wix archive was removed from this public repo on 2026-12-03** (owner decision). It is in git history and in the private hq repo folder `docs/s360-site/wix-archive/` (local copy, not committed).
 
 ---
 
@@ -58,7 +58,6 @@ Every class, camp, league or drop-in mention must say registration is in the Sho
 | `assets/fonts/` | Rajdhani 600/700, Open Sans variable. |
 | `scripts/preflight.py` | Link, asset, anchor, alt, schema, sitemap and placeholder check. `--external` checks outbound URLs. |
 | `robots.txt`, `sitemap.xml`, `.nojekyll` | SEO and Pages plumbing. **Keep `.nojekyll`.** |
-| `wix-archive/` | The old site: HTML, media, logo pack, fonts, text inventory, screenshots. |
 | `docs/` | Gap analysis, franchise research, design spec, party pricing model, publications research log. |
 
 No `CNAME` yet — added at cut-over.
